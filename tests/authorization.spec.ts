@@ -15,7 +15,7 @@ test('Sign-In button is enabled', async ({ page }) => {
 });
 
 test('Authorization error popup is displayed', async ({ page }) => {
-  await page.goto('https://fe-delivery.tallinn-learning.ee/');
+  await page.goto(process.env.APP_URL);
   await page.getByTestId('username-input').fill('username123');
   await page.getByTestId('password-input').fill('password123');
   await page.getByTestId('signIn-button').click();
